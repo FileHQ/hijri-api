@@ -1,7 +1,7 @@
 {
   "hijri_year": 1448,
   "coverage_start": "2004-01-24",
-  "generated_at": "2026-12-01T20:24:15.007Z",
+  "generated_at": "2026-12-15T13:35:28.728Z",
   "baseline": "islamic-umalqura (Intl)",
   "days": {
     "2026-06-16": {
@@ -2704,22 +2704,50 @@
       ]
     },
     "2026-12-11": {
-      "hijri": "1448-06-30",
+      "hijri": "1448-07-01",
       "year": 1448,
-      "month": 6,
-      "day": 30,
+      "month": 7,
+      "day": 1,
       "month_name": {
-        "en": "Jumada al-Thani",
-        "ur": "جمادی الثانی"
+        "en": "Rajab",
+        "ur": "رجب"
       },
-      "confidence": "unconfirmed",
+      "confidence": "confirmed",
       "sources": [
-        "https://urdu.arynews.tv/jamadi-ul-sani-moon-not-sightedin-pakistan/",
-        "https://humnews.pk/latest/626878/",
-        "https://www.aaj.tv/news/amp/30524955"
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
       ]
     },
     "2026-12-12": {
+      "hijri": "1448-07-02",
+      "year": 1448,
+      "month": 7,
+      "day": 2,
+      "month_name": {
+        "en": "Rajab",
+        "ur": "رجب"
+      },
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
+    },
+    "2026-12-13": {
       "hijri": "1448-07-03",
       "year": 1448,
       "month": 7,
@@ -2728,9 +2756,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-13": {
+    "2026-12-14": {
       "hijri": "1448-07-04",
       "year": 1448,
       "month": 7,
@@ -2739,9 +2778,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-14": {
+    "2026-12-15": {
       "hijri": "1448-07-05",
       "year": 1448,
       "month": 7,
@@ -2750,9 +2800,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-15": {
+    "2026-12-16": {
       "hijri": "1448-07-06",
       "year": 1448,
       "month": 7,
@@ -2761,9 +2822,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-16": {
+    "2026-12-17": {
       "hijri": "1448-07-07",
       "year": 1448,
       "month": 7,
@@ -2772,9 +2844,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-17": {
+    "2026-12-18": {
       "hijri": "1448-07-08",
       "year": 1448,
       "month": 7,
@@ -2783,9 +2866,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-18": {
+    "2026-12-19": {
       "hijri": "1448-07-09",
       "year": 1448,
       "month": 7,
@@ -2794,9 +2888,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-19": {
+    "2026-12-20": {
       "hijri": "1448-07-10",
       "year": 1448,
       "month": 7,
@@ -2805,9 +2910,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-20": {
+    "2026-12-21": {
       "hijri": "1448-07-11",
       "year": 1448,
       "month": 7,
@@ -2816,9 +2932,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-21": {
+    "2026-12-22": {
       "hijri": "1448-07-12",
       "year": 1448,
       "month": 7,
@@ -2827,9 +2954,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-22": {
+    "2026-12-23": {
       "hijri": "1448-07-13",
       "year": 1448,
       "month": 7,
@@ -2838,9 +2976,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-23": {
+    "2026-12-24": {
       "hijri": "1448-07-14",
       "year": 1448,
       "month": 7,
@@ -2849,9 +2998,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-24": {
+    "2026-12-25": {
       "hijri": "1448-07-15",
       "year": 1448,
       "month": 7,
@@ -2860,9 +3020,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-25": {
+    "2026-12-26": {
       "hijri": "1448-07-16",
       "year": 1448,
       "month": 7,
@@ -2871,9 +3042,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-26": {
+    "2026-12-27": {
       "hijri": "1448-07-17",
       "year": 1448,
       "month": 7,
@@ -2882,9 +3064,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-27": {
+    "2026-12-28": {
       "hijri": "1448-07-18",
       "year": 1448,
       "month": 7,
@@ -2893,9 +3086,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-28": {
+    "2026-12-29": {
       "hijri": "1448-07-19",
       "year": 1448,
       "month": 7,
@@ -2904,9 +3108,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-29": {
+    "2026-12-30": {
       "hijri": "1448-07-20",
       "year": 1448,
       "month": 7,
@@ -2915,9 +3130,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-30": {
+    "2026-12-31": {
       "hijri": "1448-07-21",
       "year": 1448,
       "month": 7,
@@ -2926,9 +3152,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2026-12-31": {
+    "2027-01-01": {
       "hijri": "1448-07-22",
       "year": 1448,
       "month": 7,
@@ -2937,9 +3174,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-01": {
+    "2027-01-02": {
       "hijri": "1448-07-23",
       "year": 1448,
       "month": 7,
@@ -2948,9 +3196,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-02": {
+    "2027-01-03": {
       "hijri": "1448-07-24",
       "year": 1448,
       "month": 7,
@@ -2959,9 +3218,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-03": {
+    "2027-01-04": {
       "hijri": "1448-07-25",
       "year": 1448,
       "month": 7,
@@ -2970,9 +3240,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-04": {
+    "2027-01-05": {
       "hijri": "1448-07-26",
       "year": 1448,
       "month": 7,
@@ -2981,9 +3262,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-05": {
+    "2027-01-06": {
       "hijri": "1448-07-27",
       "year": 1448,
       "month": 7,
@@ -2992,9 +3284,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-06": {
+    "2027-01-07": {
       "hijri": "1448-07-28",
       "year": 1448,
       "month": 7,
@@ -3003,9 +3306,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-07": {
+    "2027-01-08": {
       "hijri": "1448-07-29",
       "year": 1448,
       "month": 7,
@@ -3014,9 +3328,20 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "predicted"
+      "confidence": "confirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
-    "2027-01-08": {
+    "2027-01-09": {
       "hijri": "1448-07-30",
       "year": 1448,
       "month": 7,
@@ -3025,18 +3350,18 @@
         "en": "Rajab",
         "ur": "رجب"
       },
-      "confidence": "unconfirmed"
-    },
-    "2027-01-09": {
-      "hijri": "1448-08-01",
-      "year": 1448,
-      "month": 8,
-      "day": 1,
-      "month_name": {
-        "en": "Sha'ban",
-        "ur": "شعبان"
-      },
-      "confidence": "predicted"
+      "confidence": "unconfirmed",
+      "sources": [
+        "https://www.brecorder.com/news/40453106/winding-up-passco-govt-to-dispose-of-1m-mt-of-wheat-stock",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlJPcXdUTXpwSU53ZXRfZ0tJcUkxdWNGb1RDRTN1T2d6eXpyQU5ySER0YkF5WlFZQmUyWEg4b2VuRUlXSXhxRGZVQW8xeWFZRGZqWTJ0em1QT1VFNUVLZGFvcmxaYU96TEhXSlR5N1F0OVJ3cFRleFByNHFWdk5YTFRlUVZUQ0RMMDI0OE5LSTdSeW9NSXdsV0wtRGFxbWR6?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OY2NEZ0FnSDVKSzB0Rlk3aXdXQXVSX2NSWVBCczZOX0pjRGNORlkxNWhSUE4yLVo2Zkt1NVZEZ25GZy1JVnVxVWVaNElFdThFcW1GZGxjN1QwLTlJeWdXcEN3aHFMUEhNTFVmTUdEcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3p4bnhBd2dZeDZScngzQkxuRFo0cXBoTXUzUXpJdExkSFBMWmFIWkRDN2g1bUl3Y09HVnZjOEJPS1I3NDVweTFaUXJLTDNMNnBXYTd5TndTZ0VvVzVUQ1JrQUJhUTh1amxpb1h6RmhiaVNab3pBcnROMU5GR1NmakVuZzVRZ0h6LVBj?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFJ1QktVMFhncGxZajlFeElCMGZhX2g1NG9pX2dqZ2VIeGl6WVdhZ3VtUU9rTXZ4S2VnLVlrczJGTm9OR0xfaWlfUV9jQUxVWklPUEt5NFBjT2g5SzZNVFNoc05BQWRzZ0FEMkhnd1lEaDhERW9jRFl2akk5SXY2NUJjbXdqdXZaeGZXN2xjVEFEY3k5RVNDbUNXTTDSAVNBVV95cUxOeTFmLW54MDNZd3k0djRsVXctcEpjQ1EzblBDRHB6VW04V19Qa1pDOHJCelVMbkx0VXhHOW9wOFR3dlZSajJwUXF6NkJLbTA5dXczRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1JWm9mWk02VGt0WndVNEswd2JNQ2NPcHlXUmVrTmpSZ3RxZHhMQmdzTTdZWXVPRmFLY19mM21LaU1rY0JWbTI0R0Q1VmVKVEhNd3NPLWxTWlFLZUxLbGxaZjNvclQ1NGNvU0FHc0w5TzJYOGhZLWo4cURRbTl4NmJlYVpCNUNwOW5jSzYyU2drV184YnFNbUVqVmpxeWlS?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUxabVZUSzRqblEzcXZLZ0I1YzZHWktPMW15ZWRPUWZUeGR4TGVCR2V4ZHhCcU9Hdno0eXU5NVNpSmdRVk1wTTR5VVUyTXhUdWFCVkMyTmJmMm9aNFQtbmRfUDVQQXhUV05jbkJZQTU3aTVkOEJ2NzlRMlJhVTFwM1lPNFd5R3dtdW5wM2c4TlNQUEJNSXhnaFZ4UHVLa1HSAVZBVV95cUxQeWN0VFdvQVZsMjFNZVU0NWRzNzc3NGFBOThqQWdOMWJrSE5TX1YwbkZkY3JzTW1GVk1PTDVVazhxd0FGY0ZLaVNpUkZRQXVwZHlLMUhadw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnNQMGU0cUtPMjdKZ0g1Mzl1Q18wNy0yODFvWXJ3ZzAwSTNJbUtSazR1T1FPRGQza0VfcmhubzlPdzhYdmNHQldXREVaWEFZbF9FQmlvVEZQZWhRZE0wS0NYRXV6QWFQY2xmYXZfRmpRYndOTV9rQUMwT3FxY091cElvem1mMXFKb3Y1S09PQVpMZDRXR2tr?oc=5",
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TWlM0NG5iamFRZFNfaGR3MnRGeEpPMTV4WWxpQlVrbGRsSjRSMC1wM091U3dCU3lFc1BMcVhuWENoYjkybTFzcFktdk96Z9IBU0FVX3lxTE55MWYtbngwM1l3eTR2NGxVdy1wSmNDUTNuUENEcHpVbThXX1BrWkM4ckJ6VUxuTHRVeEc5b3A4VHd2VlJqMnBRcXo2QkttMDl1dzNF?oc=5"
+      ]
     },
     "2027-01-10": {
       "hijri": "1448-08-02",
